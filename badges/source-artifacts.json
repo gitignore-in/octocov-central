@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-11-29T17:31:49Z",
+  "generated_at": "2026-12-06T17:43:48Z",
   "sources": [
     {
       "source": "artifact://gitignore-in/gitignore-in/octocov-report",
       "repository": "gitignore-in/gitignore-in",
       "artifact_name": "octocov-report",
-      "artifact_id": 14920256007,
-      "digest": "sha256:ca618add66bc4ad0b47a50eac7011beacd8d93348a4407b61385ee159d4add33",
-      "size_in_bytes": 20996,
-      "created_at": "2026-11-24T12:25:48Z",
-      "expires_at": "2027-02-22T12:24:27Z",
-      "archive_download_url": "https://api.github.com/repos/gitignore-in/gitignore-in/actions/artifacts/14920256007/zip",
+      "artifact_id": 15323301595,
+      "digest": "sha256:d3c3b038385e0425ac6535e2bb740e32171b654d28d67227a51035b824445624",
+      "size_in_bytes": 21001,
+      "created_at": "2026-11-29T18:10:56Z",
+      "expires_at": "2027-02-27T18:08:43Z",
+      "archive_download_url": "https://api.github.com/repos/gitignore-in/gitignore-in/actions/artifacts/15323301595/zip",
       "workflow_run": {
-        "id": 45393195662,
+        "id": 46293537063,
         "head_branch": "main",
-        "head_sha": "dda3e381984e6d150d47dc884504bdb4cff277c8",
+        "head_sha": "1c8f604a582699a9b6523944890672b0388d814c",
         "repository_id": 652453259,
         "head_repository_id": 652453259
       }
@@ -23,16 +23,16 @@
       "source": "artifact://gitignore-in/website/octocov-report",
       "repository": "gitignore-in/website",
       "artifact_name": "octocov-report",
-      "artifact_id": 15197298164,
-      "digest": "sha256:2cb6d718d32d55290656c230d7e2cc0a0c4333c25ca48f76b84e54f2f3fe2a71",
+      "artifact_id": 15328998811,
+      "digest": "sha256:79381853d9f543b515a6f9656691c54c9e52a99f32df465f86be0e2f873ff206",
       "size_in_bytes": 2065,
-      "created_at": "2026-11-27T12:32:31Z",
-      "expires_at": "2027-02-25T12:31:07Z",
-      "archive_download_url": "https://api.github.com/repos/gitignore-in/website/actions/artifacts/15197298164/zip",
+      "created_at": "2026-11-29T20:53:38Z",
+      "expires_at": "2027-02-27T20:52:18Z",
+      "archive_download_url": "https://api.github.com/repos/gitignore-in/website/actions/artifacts/15328998811/zip",
       "workflow_run": {
-        "id": 45999308463,
+        "id": 46308929810,
         "head_branch": "main",
-        "head_sha": "17ef3456e3291e67c3afced9a10d0fa0187b0e31",
+        "head_sha": "fc71ef63335e86e88ff865dafb770f7d3e5ad876",
         "repository_id": 722598626,
         "head_repository_id": 722598626
       }
