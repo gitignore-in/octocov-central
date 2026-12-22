@@ -61,7 +61,7 @@ The `.octocov.yml` format is defined by upstream
 control the schema version; it follows the schema consumed by the pinned
 `k1LoW/octocov-action` version recorded in `.github/workflows/central.yml`.
 
-When Renovate or a manual bump updates the pinned action SHA:
+When Dependabot or a manual bump updates the pinned action SHA:
 
 1. Check the upstream [octocov release notes](https://github.com/k1LoW/octocov/releases)
    for breaking changes to `.octocov.yml` field names or value formats.
